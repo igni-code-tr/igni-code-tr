@@ -1,16 +1,17 @@
-## Hi there 👋
+## IGNI Code
 
-<!--
-**igni-code-tr/igni-code-tr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**CODESYS-based control software for mobile machines and vehicle superstructures.**
 
-Here are some ideas to get you started:
+We build application software for mobile hydraulics, fire truck superstructure control and on-vehicle automation, designed to work reliably in the field.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Focus**
+- CODESYS application software (IEC 61131-3)
+- Fire truck superstructure control
+- Mobile machine control systems
+- CAN / CANopen communication
+- HMI–PLC architecture
+- Systematic fault finding
+
+**Approach:** Build it, test it, find the real cause, fix it.
+
+🌐 [www.ignicode.com](https://www.ignicode.com) · ✉️ info@ignicode.com · 📍 Izmir, Türkiye
